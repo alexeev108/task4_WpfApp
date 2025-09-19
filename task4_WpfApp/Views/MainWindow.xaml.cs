@@ -163,6 +163,6 @@ namespace task4_WpfApp
                     resSum_8.Text = "Введите корректно";
                 }
             }
-        }
+        }        
     }
 }
